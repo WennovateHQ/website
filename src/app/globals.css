@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  body {
+    @apply text-gray-900 bg-white antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  p {
+    @apply text-gray-600;
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-20 lg:py-32;
+  }
+  
+  .section-padding-sm {
+    @apply py-16 lg:py-20;
+  }
+  
+  /* Wennovate Button Styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 font-medium text-sm tracking-wide uppercase hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 transition-all duration-300 ease-out;
+    background-color: #0075B8;
+    color: white;
+    letter-spacing: 0.05em;
+  }
+  
+  .btn-primary:hover {
+    background-color: #032B44;
+  }
+  
+  .btn-primary:focus {
+    @apply ring-blue-500;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 border-2 font-medium text-sm tracking-wide uppercase hover:text-white focus:outline-none focus:ring-2 focus:ring-offset-2 transition-all duration-300 ease-out;
+    border-color: #0075B8;
+    color: #0075B8;
+    letter-spacing: 0.05em;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #0075B8;
+  }
+  
+  .btn-secondary:focus {
+    @apply ring-blue-500;
+  }
+  
+  .btn-accent {
+    @apply inline-flex items-center justify-center px-8 py-4 font-medium text-sm tracking-wide uppercase hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 transition-all duration-300 ease-out;
+    background-color: #FFC67D;
+    color: #032B44;
+    letter-spacing: 0.05em;
+  }
+  
+  .btn-accent:hover {
+    background-color: #ffb85c;
+  }
+  
+  .btn-accent:focus {
+    @apply ring-orange-300;
+  }
+  
+  /* Card Styles */
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-100;
+  }
+  
+  .card-elevated {
+    @apply bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300;
+  }
+  
+  /* Form Styles */
+  .form-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-200;
+  }
+  
+  .form-textarea {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-200;
+    resize: vertical;
+  }
+  
+  .form-select {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-200 bg-white;
+  }
+  
+  /* Utility Classes */
+  .text-gradient {
+    background: linear-gradient(135deg, #0075B8 0%, #032B44 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .bg-gradient {
+    background: linear-gradient(135deg, #0075B8 0%, #032B44 100%);
+  }
+  
+  .bg-gradient-light {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  }
+}
